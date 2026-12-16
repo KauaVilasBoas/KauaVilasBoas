@@ -15,7 +15,7 @@ At my day job at Branef, four years into my career, I build health-surveillance 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/metrics-dark.svg">
-  <img src="profile/metrics-light.svg" width="100%" alt="Metrics: 4 products in production; 9,110 NuGet downloads; 3.5k+ automated tests; 0.934 retrieval recall@10; 37 ADRs written">
+  <img src="profile/metrics-light.svg" width="100%" alt="Metrics: 4 products in production; 9,658 NuGet downloads; 3.5k+ automated tests; 0.934 retrieval recall@10; 37 ADRs written">
 </picture>
 
 <sub>Sources: [NuGet profile](https://www.nuget.org/profiles/kauavilasboas) · [Normetry eval reports](https://github.com/KauaVilasBoas/Normetry/tree/main/evals/reports) · [Normetry ADRs](https://github.com/KauaVilasBoas/Normetry/tree/main/docs/adr) · [Lumen ADRs](https://github.com/KauaVilasBoas/Lumen/tree/main/docs/adr). The card is redrawn every night by [a small workflow](.github/workflows/metrics.yml).</sub>
